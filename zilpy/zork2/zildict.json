@@ -1,0 +1,3125 @@
+{
+  "schema_version": 1,
+  "game": "zork2",
+  "source_backend": "zilpy",
+  "significant_chars": 6,
+  "words": {
+    "\"": [
+      "buzz"
+    ],
+    "#command": [
+      "syntax",
+      "verb"
+    ],
+    "#random": [
+      "syntax",
+      "verb"
+    ],
+    "#record": [
+      "syntax",
+      "verb"
+    ],
+    "#unrecord": [
+      "syntax",
+      "verb"
+    ],
+    "$verify": [
+      "syntax",
+      "verb"
+    ],
+    ",": [
+      "buzz"
+    ],
+    ".": [
+      "buzz"
+    ],
+    "a": [
+      "buzz",
+      "code_literal"
+    ],
+    "about": [
+      "preposition",
+      "syntax"
+    ],
+    "across": [
+      "preposition",
+      "syntax"
+    ],
+    "activate": [
+      "syntax",
+      "verb"
+    ],
+    "adventurer": [
+      "noun"
+    ],
+    "again": [
+      "buzz",
+      "code_literal"
+    ],
+    "air": [
+      "noun"
+    ],
+    "alembic": [
+      "noun"
+    ],
+    "all": [
+      "buzz",
+      "code_literal"
+    ],
+    "an": [
+      "buzz",
+      "code_literal"
+    ],
+    "and": [
+      "buzz",
+      "code_literal"
+    ],
+    "animal": [
+      "noun"
+    ],
+    "answer": [
+      "syntax",
+      "verb"
+    ],
+    "antique": [
+      "adjective"
+    ],
+    "apply": [
+      "syntax",
+      "verb"
+    ],
+    "aquarium": [
+      "noun"
+    ],
+    "arbor": [
+      "noun"
+    ],
+    "around": [
+      "preposition",
+      "syntax"
+    ],
+    "art": [
+      "noun"
+    ],
+    "ask": [
+      "verb"
+    ],
+    "at": [
+      "preposition",
+      "syntax"
+    ],
+    "attach": [
+      "verb"
+    ],
+    "attack": [
+      "syntax",
+      "verb"
+    ],
+    "aviator": [
+      "noun"
+    ],
+    "awake": [
+      "verb"
+    ],
+    "away": [
+      "preposition",
+      "syntax"
+    ],
+    "baby": [
+      "adjective"
+    ],
+    "back": [
+      "syntax",
+      "verb"
+    ],
+    "bag": [
+      "noun"
+    ],
+    "ball": [
+      "noun"
+    ],
+    "balloon": [
+      "noun"
+    ],
+    "banish": [
+      "verb"
+    ],
+    "bank": [
+      "adjective"
+    ],
+    "bare": [
+      "adjective"
+    ],
+    "barf": [
+      "verb"
+    ],
+    "barred": [
+      "adjective"
+    ],
+    "baseball": [
+      "adjective"
+    ],
+    "basket": [
+      "noun"
+    ],
+    "bat": [
+      "noun"
+    ],
+    "bathe": [
+      "verb"
+    ],
+    "beautiful": [
+      "adjective"
+    ],
+    "begone": [
+      "verb"
+    ],
+    "behind": [
+      "preposition",
+      "syntax"
+    ],
+    "below": [
+      "preposition"
+    ],
+    "bench": [
+      "noun"
+    ],
+    "beneath": [
+      "preposition"
+    ],
+    "bills": [
+      "noun"
+    ],
+    "bite": [
+      "verb"
+    ],
+    "black": [
+      "adjective"
+    ],
+    "blade": [
+      "noun"
+    ],
+    "blast": [
+      "syntax",
+      "verb"
+    ],
+    "bless": [
+      "noun"
+    ],
+    "blessings": [
+      "noun"
+    ],
+    "block": [
+      "verb"
+    ],
+    "blow": [
+      "syntax",
+      "verb"
+    ],
+    "blue": [
+      "adjective"
+    ],
+    "board": [
+      "syntax",
+      "verb"
+    ],
+    "book": [
+      "noun"
+    ],
+    "books": [
+      "noun"
+    ],
+    "bottle": [
+      "noun"
+    ],
+    "box": [
+      "noun"
+    ],
+    "braided": [
+      "adjective"
+    ],
+    "brandish": [
+      "verb"
+    ],
+    "brass": [
+      "adjective"
+    ],
+    "break": [
+      "verb"
+    ],
+    "breath": [
+      "noun"
+    ],
+    "brick": [
+      "noun"
+    ],
+    "bridge": [
+      "noun"
+    ],
+    "brief": [
+      "syntax",
+      "verb"
+    ],
+    "brochure": [
+      "noun"
+    ],
+    "broken": [
+      "adjective"
+    ],
+    "brush": [
+      "syntax",
+      "verb"
+    ],
+    "bucket": [
+      "noun"
+    ],
+    "bug": [
+      "syntax",
+      "verb"
+    ],
+    "burn": [
+      "syntax",
+      "verb"
+    ],
+    "bush": [
+      "noun"
+    ],
+    "but": [
+      "buzz",
+      "code_literal"
+    ],
+    "button": [
+      "noun"
+    ],
+    "c3po": [
+      "noun"
+    ],
+    "cabinet": [
+      "noun"
+    ],
+    "cage": [
+      "noun"
+    ],
+    "cake": [
+      "noun"
+    ],
+    "cakes": [
+      "noun"
+    ],
+    "can": [
+      "noun"
+    ],
+    "candied": [
+      "adjective"
+    ],
+    "candles": [
+      "noun"
+    ],
+    "candy": [
+      "noun"
+    ],
+    "card": [
+      "noun"
+    ],
+    "carry": [
+      "verb"
+    ],
+    "case": [
+      "noun"
+    ],
+    "cast": [
+      "verb"
+    ],
+    "catch": [
+      "verb"
+    ],
+    "cerberus": [
+      "noun"
+    ],
+    "chalk": [
+      "adjective"
+    ],
+    "chant": [
+      "verb"
+    ],
+    "chase": [
+      "verb"
+    ],
+    "chasm": [
+      "noun"
+    ],
+    "chest": [
+      "noun"
+    ],
+    "china": [
+      "adjective"
+    ],
+    "chomp": [
+      "syntax",
+      "verb"
+    ],
+    "chuck": [
+      "verb"
+    ],
+    "circle": [
+      "noun"
+    ],
+    "clay": [
+      "adjective"
+    ],
+    "clean": [
+      "verb"
+    ],
+    "clear": [
+      "adjective"
+    ],
+    "climb": [
+      "syntax",
+      "verb"
+    ],
+    "close": [
+      "syntax",
+      "verb"
+    ],
+    "cloth": [
+      "adjective"
+    ],
+    "club": [
+      "noun"
+    ],
+    "cobwebbed": [
+      "adjective"
+    ],
+    "coil": [
+      "noun"
+    ],
+    "coin": [
+      "noun"
+    ],
+    "cold": [
+      "adjective"
+    ],
+    "collar": [
+      "noun"
+    ],
+    "come": [
+      "verb"
+    ],
+    "comma": [
+      "code_literal"
+    ],
+    "command": [
+      "syntax",
+      "verb"
+    ],
+    "compass": [
+      "noun"
+    ],
+    "consume": [
+      "verb"
+    ],
+    "count": [
+      "syntax",
+      "verb"
+    ],
+    "cover": [
+      "noun"
+    ],
+    "crack": [
+      "noun",
+      "pseudo"
+    ],
+    "crawlway": [
+      "noun"
+    ],
+    "cretin": [
+      "noun"
+    ],
+    "cross": [
+      "direction",
+      "syntax",
+      "verb"
+    ],
+    "crown": [
+      "noun"
+    ],
+    "crypt": [
+      "adjective",
+      "noun",
+      "pseudo"
+    ],
+    "crystal": [
+      "adjective"
+    ],
+    "cube": [
+      "noun"
+    ],
+    "curse": [
+      "syntax",
+      "verb"
+    ],
+    "curtain": [
+      "noun"
+    ],
+    "cut": [
+      "syntax",
+      "verb"
+    ],
+    "d": [
+      "direction",
+      "preposition"
+    ],
+    "damage": [
+      "verb"
+    ],
+    "damn": [
+      "verb"
+    ],
+    "dark": [
+      "adjective"
+    ],
+    "dead": [
+      "adjective"
+    ],
+    "deep": [
+      "adjective"
+    ],
+    "deflate": [
+      "syntax",
+      "verb"
+    ],
+    "degree": [
+      "noun"
+    ],
+    "delicate": [
+      "adjective"
+    ],
+    "demon": [
+      "noun"
+    ],
+    "dented": [
+      "adjective"
+    ],
+    "deposit": [
+      "adjective"
+    ],
+    "describe": [
+      "verb"
+    ],
+    "destroy": [
+      "syntax",
+      "verb"
+    ],
+    "devil": [
+      "noun"
+    ],
+    "diagnose": [
+      "syntax",
+      "verb"
+    ],
+    "diamond": [
+      "adjective"
+    ],
+    "dig": [
+      "syntax",
+      "verb"
+    ],
+    "dimly": [
+      "adjective"
+    ],
+    "diploma": [
+      "noun"
+    ],
+    "dirt": [
+      "noun"
+    ],
+    "disembark": [
+      "syntax",
+      "verb"
+    ],
+    "disenchant": [
+      "syntax",
+      "verb"
+    ],
+    "dispatch": [
+      "verb"
+    ],
+    "dive": [
+      "verb"
+    ],
+    "djinn": [
+      "noun"
+    ],
+    "dog": [
+      "adjective",
+      "noun"
+    ],
+    "donate": [
+      "verb"
+    ],
+    "door": [
+      "noun"
+    ],
+    "douse": [
+      "verb"
+    ],
+    "down": [
+      "direction",
+      "preposition",
+      "syntax"
+    ],
+    "dragon": [
+      "noun"
+    ],
+    "drink": [
+      "syntax",
+      "verb"
+    ],
+    "drive": [
+      "verb"
+    ],
+    "drop": [
+      "syntax",
+      "verb"
+    ],
+    "dull": [
+      "adjective"
+    ],
+    "dusty": [
+      "adjective"
+    ],
+    "e": [
+      "adjective",
+      "direction"
+    ],
+    "east": [
+      "adjective",
+      "direction"
+    ],
+    "eastern": [
+      "adjective"
+    ],
+    "eat": [
+      "syntax",
+      "verb"
+    ],
+    "echo": [
+      "syntax",
+      "verb"
+    ],
+    "elvish": [
+      "adjective"
+    ],
+    "enchant": [
+      "syntax",
+      "verb"
+    ],
+    "enormous": [
+      "adjective"
+    ],
+    "enter": [
+      "syntax",
+      "verb"
+    ],
+    "etchings": [
+      "noun"
+    ],
+    "examine": [
+      "syntax",
+      "verb"
+    ],
+    "except": [
+      "buzz",
+      "code_literal"
+    ],
+    "exit": [
+      "syntax",
+      "verb"
+    ],
+    "exorcise": [
+      "syntax",
+      "verb"
+    ],
+    "extinguish": [
+      "syntax",
+      "verb"
+    ],
+    "f": [
+      "adjective",
+      "noun"
+    ],
+    "fall": [
+      "buzz",
+      "code_literal"
+    ],
+    "fancy": [
+      "adjective"
+    ],
+    "fantasize": [
+      "buzz",
+      "code_literal"
+    ],
+    "fasten": [
+      "verb"
+    ],
+    "fear": [
+      "buzz",
+      "code_literal"
+    ],
+    "feeble": [
+      "buzz",
+      "code_literal"
+    ],
+    "feed": [
+      "verb"
+    ],
+    "feel": [
+      "verb"
+    ],
+    "fence": [
+      "buzz",
+      "code_literal"
+    ],
+    "ferment": [
+      "buzz",
+      "code_literal"
+    ],
+    "fierce": [
+      "buzz",
+      "code_literal"
+    ],
+    "fight": [
+      "verb"
+    ],
+    "filch": [
+      "buzz",
+      "code_literal"
+    ],
+    "fill": [
+      "syntax",
+      "verb"
+    ],
+    "find": [
+      "syntax",
+      "verb"
+    ],
+    "fireproof": [
+      "buzz"
+    ],
+    "fix": [
+      "verb"
+    ],
+    "flask": [
+      "noun"
+    ],
+    "flathead": [
+      "adjective"
+    ],
+    "flip": [
+      "verb"
+    ],
+    "float": [
+      "buzz",
+      "code_literal"
+    ],
+    "floor": [
+      "noun"
+    ],
+    "flowing": [
+      "adjective"
+    ],
+    "fluoresce": [
+      "buzz",
+      "code_literal"
+    ],
+    "follow": [
+      "syntax",
+      "verb"
+    ],
+    "foobar": [
+      "pseudo"
+    ],
+    "footpad": [
+      "noun"
+    ],
+    "for": [
+      "preposition",
+      "syntax"
+    ],
+    "forbidding": [
+      "adjective"
+    ],
+    "ford": [
+      "direction",
+      "verb"
+    ],
+    "forest": [
+      "adjective"
+    ],
+    "free": [
+      "verb"
+    ],
+    "freeze": [
+      "buzz",
+      "code_literal"
+    ],
+    "frobozz": [
+      "adjective",
+      "syntax",
+      "verb"
+    ],
+    "from": [
+      "preposition",
+      "syntax"
+    ],
+    "frosted": [
+      "adjective"
+    ],
+    "frotz": [
+      "buzz"
+    ],
+    "fry": [
+      "buzz",
+      "code_literal"
+    ],
+    "fuck": [
+      "verb"
+    ],
+    "fudge": [
+      "buzz",
+      "code_literal"
+    ],
+    "fumble": [
+      "buzz",
+      "code_literal"
+    ],
+    "fuse": [
+      "noun"
+    ],
+    "g": [
+      "buzz",
+      "code_literal"
+    ],
+    "gaudy": [
+      "adjective"
+    ],
+    "gaze": [
+      "verb"
+    ],
+    "gazebo": [
+      "noun"
+    ],
+    "genie": [
+      "noun"
+    ],
+    "get": [
+      "verb"
+    ],
+    "giant": [
+      "adjective"
+    ],
+    "give": [
+      "syntax",
+      "verb"
+    ],
+    "glacier": [
+      "noun"
+    ],
+    "glamdring": [
+      "noun"
+    ],
+    "glass": [
+      "adjective",
+      "noun"
+    ],
+    "glossy": [
+      "adjective"
+    ],
+    "glowing": [
+      "adjective"
+    ],
+    "glue": [
+      "verb"
+    ],
+    "gnome": [
+      "noun"
+    ],
+    "go": [
+      "verb"
+    ],
+    "gold": [
+      "adjective",
+      "noun"
+    ],
+    "grab": [
+      "verb"
+    ],
+    "graces": [
+      "noun"
+    ],
+    "grasshoppers": [
+      "noun"
+    ],
+    "grave": [
+      "noun"
+    ],
+    "grease": [
+      "verb"
+    ],
+    "great": [
+      "adjective"
+    ],
+    "green": [
+      "adjective"
+    ],
+    "ground": [
+      "noun"
+    ],
+    "grue": [
+      "adjective",
+      "noun"
+    ],
+    "guardian": [
+      "noun"
+    ],
+    "h2o": [
+      "noun"
+    ],
+    "hand": [
+      "noun",
+      "verb"
+    ],
+    "hands": [
+      "noun"
+    ],
+    "handsome": [
+      "adjective"
+    ],
+    "hatch": [
+      "syntax",
+      "verb"
+    ],
+    "head": [
+      "noun"
+    ],
+    "headed": [
+      "adjective"
+    ],
+    "heads": [
+      "noun"
+    ],
+    "heavy": [
+      "adjective"
+    ],
+    "hedge": [
+      "noun"
+    ],
+    "hedges": [
+      "noun"
+    ],
+    "hello": [
+      "code_literal",
+      "syntax",
+      "verb"
+    ],
+    "her": [
+      "noun"
+    ],
+    "here": [
+      "buzz"
+    ],
+    "hi": [
+      "verb"
+    ],
+    "hide": [
+      "verb"
+    ],
+    "him": [
+      "noun"
+    ],
+    "hit": [
+      "verb"
+    ],
+    "hold": [
+      "verb"
+    ],
+    "hole": [
+      "noun",
+      "pseudo"
+    ],
+    "homunculi": [
+      "pseudo"
+    ],
+    "hook": [
+      "noun"
+    ],
+    "hop": [
+      "verb"
+    ],
+    "hound": [
+      "noun"
+    ],
+    "huge": [
+      "adjective"
+    ],
+    "hungry": [
+      "adjective"
+    ],
+    "hurl": [
+      "verb"
+    ],
+    "hurt": [
+      "verb"
+    ],
+    "i": [
+      "verb"
+    ],
+    "ice": [
+      "noun"
+    ],
+    "icing": [
+      "noun"
+    ],
+    "icy": [
+      "adjective"
+    ],
+    "ignite": [
+      "verb"
+    ],
+    "imbibe": [
+      "verb"
+    ],
+    "in": [
+      "direction",
+      "preposition",
+      "syntax"
+    ],
+    "incant": [
+      "syntax",
+      "verb"
+    ],
+    "incinerate": [
+      "verb"
+    ],
+    "inflat": [
+      "syntax",
+      "verb"
+    ],
+    "injure": [
+      "verb"
+    ],
+    "insert": [
+      "verb"
+    ],
+    "inside": [
+      "direction",
+      "preposition"
+    ],
+    "instructions": [
+      "noun"
+    ],
+    "intnum": [
+      "code_literal",
+      "noun"
+    ],
+    "into": [
+      "direction",
+      "preposition"
+    ],
+    "inventory": [
+      "syntax",
+      "verb"
+    ],
+    "iron": [
+      "adjective"
+    ],
+    "is": [
+      "buzz"
+    ],
+    "it": [
+      "code_literal",
+      "noun"
+    ],
+    "jump": [
+      "syntax",
+      "verb"
+    ],
+    "keeper": [
+      "noun"
+    ],
+    "key": [
+      "noun"
+    ],
+    "keyhole": [
+      "noun"
+    ],
+    "kick": [
+      "syntax",
+      "verb"
+    ],
+    "kill": [
+      "syntax",
+      "verb"
+    ],
+    "kiss": [
+      "syntax",
+      "verb"
+    ],
+    "knives": [
+      "noun"
+    ],
+    "knock": [
+      "syntax",
+      "verb"
+    ],
+    "krebf": [
+      "noun"
+    ],
+    "l": [
+      "verb"
+    ],
+    "label": [
+      "noun"
+    ],
+    "lady": [
+      "noun"
+    ],
+    "lamp": [
+      "noun"
+    ],
+    "land": [
+      "direction"
+    ],
+    "lantern": [
+      "noun"
+    ],
+    "large": [
+      "adjective"
+    ],
+    "launch": [
+      "syntax",
+      "verb"
+    ],
+    "leak": [
+      "noun"
+    ],
+    "lean": [
+      "syntax",
+      "verb"
+    ],
+    "leap": [
+      "verb"
+    ],
+    "leather": [
+      "adjective"
+    ],
+    "leave": [
+      "syntax",
+      "verb"
+    ],
+    "letter": [
+      "adjective",
+      "noun"
+    ],
+    "lid": [
+      "noun"
+    ],
+    "lift": [
+      "verb"
+    ],
+    "light": [
+      "noun",
+      "syntax",
+      "verb"
+    ],
+    "liquid": [
+      "noun"
+    ],
+    "liquify": [
+      "verb"
+    ],
+    "listen": [
+      "syntax",
+      "verb"
+    ],
+    "little": [
+      "adjective"
+    ],
+    "lizard": [
+      "noun"
+    ],
+    "lock": [
+      "syntax",
+      "verb"
+    ],
+    "long": [
+      "adjective"
+    ],
+    "look": [
+      "syntax",
+      "verb"
+    ],
+    "lose": [
+      "verb"
+    ],
+    "lower": [
+      "syntax",
+      "verb"
+    ],
+    "lubricate": [
+      "syntax",
+      "verb"
+    ],
+    "lungs": [
+      "noun"
+    ],
+    "lurking": [
+      "adjective"
+    ],
+    "magic": [
+      "adjective"
+    ],
+    "magician": [
+      "noun"
+    ],
+    "make": [
+      "syntax",
+      "verb"
+    ],
+    "man": [
+      "noun"
+    ],
+    "mangled": [
+      "adjective"
+    ],
+    "many": [
+      "adjective"
+    ],
+    "marble": [
+      "adjective"
+    ],
+    "mass": [
+      "noun"
+    ],
+    "mat": [
+      "noun"
+    ],
+    "match": [
+      "noun"
+    ],
+    "matchbook": [
+      "noun"
+    ],
+    "matches": [
+      "noun"
+    ],
+    "me": [
+      "code_literal",
+      "noun"
+    ],
+    "melt": [
+      "syntax",
+      "verb"
+    ],
+    "menhir": [
+      "noun"
+    ],
+    "metal": [
+      "adjective"
+    ],
+    "moby": [
+      "adjective"
+    ],
+    "molest": [
+      "verb"
+    ],
+    "money": [
+      "noun"
+    ],
+    "monster": [
+      "noun"
+    ],
+    "mortar": [
+      "pseudo"
+    ],
+    "moss": [
+      "noun"
+    ],
+    "mosses": [
+      "noun"
+    ],
+    "mouth": [
+      "noun"
+    ],
+    "move": [
+      "syntax",
+      "verb"
+    ],
+    "mumble": [
+      "syntax",
+      "verb"
+    ],
+    "murder": [
+      "verb"
+    ],
+    "myself": [
+      "noun"
+    ],
+    "n": [
+      "adjective",
+      "direction"
+    ],
+    "narrow": [
+      "adjective"
+    ],
+    "nasty": [
+      "adjective"
+    ],
+    "ne": [
+      "direction"
+    ],
+    "neat": [
+      "adjective"
+    ],
+    "necklace": [
+      "noun"
+    ],
+    "news": [
+      "adjective"
+    ],
+    "newspaper": [
+      "adjective",
+      "noun"
+    ],
+    "nicked": [
+      "adjective"
+    ],
+    "no": [
+      "buzz"
+    ],
+    "north": [
+      "adjective",
+      "direction"
+    ],
+    "northe": [
+      "adjective",
+      "direction"
+    ],
+    "northwest": [
+      "direction"
+    ],
+    "note": [
+      "noun"
+    ],
+    "nw": [
+      "direction"
+    ],
+    "oak": [
+      "adjective"
+    ],
+    "oblong": [
+      "adjective"
+    ],
+    "obsidian": [
+      "adjective"
+    ],
+    "odysseus": [
+      "syntax",
+      "verb"
+    ],
+    "of": [
+      "buzz",
+      "code_literal"
+    ],
+    "off": [
+      "preposition",
+      "syntax"
+    ],
+    "offer": [
+      "verb"
+    ],
+    "oil": [
+      "verb"
+    ],
+    "old": [
+      "adjective"
+    ],
+    "on": [
+      "preposition",
+      "syntax"
+    ],
+    "one": [
+      "buzz",
+      "code_literal"
+    ],
+    "onto": [
+      "preposition"
+    ],
+    "oops": [
+      "buzz",
+      "code_literal"
+    ],
+    "open": [
+      "syntax",
+      "verb"
+    ],
+    "opener": [
+      "noun"
+    ],
+    "orange": [
+      "adjective"
+    ],
+    "orcrist": [
+      "noun"
+    ],
+    "out": [
+      "code_literal",
+      "direction",
+      "preposition",
+      "syntax"
+    ],
+    "over": [
+      "preposition",
+      "syntax"
+    ],
+    "owl": [
+      "pseudo"
+    ],
+    "ozmoo": [
+      "buzz"
+    ],
+    "package": [
+      "noun"
+    ],
+    "painting": [
+      "noun"
+    ],
+    "pair": [
+      "noun"
+    ],
+    "palantir": [
+      "noun"
+    ],
+    "paper": [
+      "noun"
+    ],
+    "passage": [
+      "noun"
+    ],
+    "pat": [
+      "verb"
+    ],
+    "patch": [
+      "verb"
+    ],
+    "path": [
+      "noun"
+    ],
+    "peal": [
+      "verb"
+    ],
+    "pearl": [
+      "adjective"
+    ],
+    "pearls": [
+      "noun"
+    ],
+    "pentagram": [
+      "noun"
+    ],
+    "perfect": [
+      "adjective"
+    ],
+    "period": [
+      "code_literal"
+    ],
+    "pestle": [
+      "pseudo"
+    ],
+    "pet": [
+      "verb"
+    ],
+    "phosphorescent": [
+      "adjective"
+    ],
+    "pick": [
+      "syntax",
+      "verb"
+    ],
+    "piece": [
+      "noun"
+    ],
+    "pierce": [
+      "verb"
+    ],
+    "place": [
+      "adjective",
+      "verb"
+    ],
+    "placem": [
+      "noun"
+    ],
+    "play": [
+      "syntax",
+      "verb"
+    ],
+    "plug": [
+      "syntax",
+      "verb"
+    ],
+    "plugh": [
+      "syntax",
+      "verb"
+    ],
+    "poke": [
+      "syntax",
+      "verb"
+    ],
+    "pole": [
+      "noun"
+    ],
+    "poles": [
+      "noun"
+    ],
+    "pool": [
+      "noun"
+    ],
+    "portrait": [
+      "noun"
+    ],
+    "post": [
+      "noun"
+    ],
+    "posts": [
+      "noun"
+    ],
+    "pot": [
+      "noun"
+    ],
+    "pour": [
+      "syntax",
+      "verb"
+    ],
+    "pray": [
+      "syntax",
+      "verb"
+    ],
+    "press": [
+      "verb"
+    ],
+    "priceless": [
+      "adjective"
+    ],
+    "princess": [
+      "noun"
+    ],
+    "proceed": [
+      "verb"
+    ],
+    "pull": [
+      "syntax",
+      "verb"
+    ],
+    "pump": [
+      "syntax",
+      "verb"
+    ],
+    "puncture": [
+      "syntax",
+      "verb"
+    ],
+    "purple": [
+      "adjective"
+    ],
+    "pursue": [
+      "verb"
+    ],
+    "push": [
+      "syntax",
+      "verb"
+    ],
+    "put": [
+      "syntax",
+      "verb"
+    ],
+    "q": [
+      "code_literal",
+      "verb"
+    ],
+    "quantity": [
+      "noun"
+    ],
+    "quit": [
+      "code_literal",
+      "syntax",
+      "verb"
+    ],
+    "quote": [
+      "code_literal"
+    ],
+    "r2d2": [
+      "noun"
+    ],
+    "rack": [
+      "noun"
+    ],
+    "raise": [
+      "syntax",
+      "verb"
+    ],
+    "rap": [
+      "verb"
+    ],
+    "rape": [
+      "syntax",
+      "verb"
+    ],
+    "rare": [
+      "adjective"
+    ],
+    "ravine": [
+      "noun"
+    ],
+    "read": [
+      "syntax",
+      "verb"
+    ],
+    "receptacle": [
+      "noun"
+    ],
+    "red": [
+      "adjective"
+    ],
+    "release": [
+      "verb"
+    ],
+    "remove": [
+      "verb"
+    ],
+    "repair": [
+      "verb"
+    ],
+    "repellent": [
+      "noun"
+    ],
+    "repent": [
+      "syntax",
+      "verb"
+    ],
+    "reply": [
+      "verb"
+    ],
+    "restart": [
+      "code_literal",
+      "syntax",
+      "verb"
+    ],
+    "restore": [
+      "code_literal",
+      "syntax",
+      "verb"
+    ],
+    "ribbon": [
+      "noun"
+    ],
+    "rickety": [
+      "adjective"
+    ],
+    "riddle": [
+      "pseudo"
+    ],
+    "ring": [
+      "syntax",
+      "verb"
+    ],
+    "robby": [
+      "noun"
+    ],
+    "robot": [
+      "noun"
+    ],
+    "rock": [
+      "noun"
+    ],
+    "roll": [
+      "syntax",
+      "verb"
+    ],
+    "rope": [
+      "noun"
+    ],
+    "rose": [
+      "adjective",
+      "noun"
+    ],
+    "roses": [
+      "noun"
+    ],
+    "rotten": [
+      "adjective"
+    ],
+    "round": [
+      "adjective"
+    ],
+    "rub": [
+      "syntax",
+      "verb"
+    ],
+    "ruby": [
+      "adjective",
+      "noun"
+    ],
+    "run": [
+      "verb"
+    ],
+    "rusty": [
+      "adjective"
+    ],
+    "s": [
+      "adjective",
+      "direction"
+    ],
+    "safe": [
+      "noun"
+    ],
+    "safety": [
+      "adjective"
+    ],
+    "sailor": [
+      "noun"
+    ],
+    "sand": [
+      "noun"
+    ],
+    "sapphire": [
+      "adjective"
+    ],
+    "satin": [
+      "adjective"
+    ],
+    "save": [
+      "syntax",
+      "verb"
+    ],
+    "say": [
+      "syntax",
+      "verb"
+    ],
+    "score": [
+      "syntax",
+      "verb"
+    ],
+    "scream": [
+      "verb"
+    ],
+    "script": [
+      "syntax",
+      "verb"
+    ],
+    "se": [
+      "direction"
+    ],
+    "sea": [
+      "adjective"
+    ],
+    "search": [
+      "syntax",
+      "verb"
+    ],
+    "secret": [
+      "adjective"
+    ],
+    "secure": [
+      "verb"
+    ],
+    "see": [
+      "verb"
+    ],
+    "seek": [
+      "verb"
+    ],
+    "self": [
+      "noun"
+    ],
+    "send": [
+      "syntax",
+      "verb"
+    ],
+    "serpent": [
+      "noun"
+    ],
+    "set": [
+      "noun",
+      "verb"
+    ],
+    "shake": [
+      "syntax",
+      "verb"
+    ],
+    "shimmering": [
+      "adjective"
+    ],
+    "shit": [
+      "verb"
+    ],
+    "shout": [
+      "verb"
+    ],
+    "shut": [
+      "verb"
+    ],
+    "sigh": [
+      "verb"
+    ],
+    "silent": [
+      "adjective"
+    ],
+    "sinister": [
+      "adjective"
+    ],
+    "sit": [
+      "verb"
+    ],
+    "skim": [
+      "verb"
+    ],
+    "skip": [
+      "syntax",
+      "verb"
+    ],
+    "slay": [
+      "verb"
+    ],
+    "slice": [
+      "verb"
+    ],
+    "slide": [
+      "syntax",
+      "verb"
+    ],
+    "slot": [
+      "noun"
+    ],
+    "small": [
+      "adjective"
+    ],
+    "smash": [
+      "verb"
+    ],
+    "smaug": [
+      "noun"
+    ],
+    "smell": [
+      "syntax",
+      "verb"
+    ],
+    "smoky": [
+      "adjective"
+    ],
+    "snake": [
+      "noun"
+    ],
+    "sniff": [
+      "verb"
+    ],
+    "solid": [
+      "adjective"
+    ],
+    "sorceror": [
+      "noun"
+    ],
+    "south": [
+      "adjective",
+      "direction"
+    ],
+    "southe": [
+      "adjective",
+      "direction"
+    ],
+    "southwest": [
+      "direction"
+    ],
+    "sphere": [
+      "noun"
+    ],
+    "spill": [
+      "verb"
+    ],
+    "spin": [
+      "syntax",
+      "verb"
+    ],
+    "spray": [
+      "syntax",
+      "verb"
+    ],
+    "square": [
+      "adjective"
+    ],
+    "squeeze": [
+      "syntax",
+      "verb"
+    ],
+    "stab": [
+      "syntax",
+      "verb"
+    ],
+    "stack": [
+      "noun"
+    ],
+    "staircase": [
+      "noun"
+    ],
+    "stairs": [
+      "noun"
+    ],
+    "stairway": [
+      "noun"
+    ],
+    "stalactite": [
+      "pseudo"
+    ],
+    "stalagmite": [
+      "pseudo"
+    ],
+    "stamp": [
+      "noun"
+    ],
+    "stand": [
+      "noun",
+      "syntax",
+      "verb"
+    ],
+    "stands": [
+      "noun"
+    ],
+    "star": [
+      "noun"
+    ],
+    "stare": [
+      "verb"
+    ],
+    "startle": [
+      "verb"
+    ],
+    "statuette": [
+      "noun"
+    ],
+    "stay": [
+      "syntax",
+      "verb"
+    ],
+    "steel": [
+      "adjective"
+    ],
+    "steep": [
+      "adjective"
+    ],
+    "step": [
+      "verb"
+    ],
+    "steps": [
+      "noun"
+    ],
+    "stone": [
+      "adjective",
+      "noun"
+    ],
+    "stradivarius": [
+      "noun"
+    ],
+    "strange": [
+      "adjective"
+    ],
+    "stream": [
+      "noun"
+    ],
+    "strike": [
+      "syntax",
+      "verb"
+    ],
+    "string": [
+      "noun"
+    ],
+    "structure": [
+      "noun"
+    ],
+    "stuff": [
+      "verb"
+    ],
+    "super": [
+      "syntax",
+      "verb"
+    ],
+    "superbrief": [
+      "verb"
+    ],
+    "surprise": [
+      "verb"
+    ],
+    "sw": [
+      "direction"
+    ],
+    "swallow": [
+      "verb"
+    ],
+    "swim": [
+      "syntax",
+      "verb"
+    ],
+    "swing": [
+      "syntax",
+      "verb"
+    ],
+    "sword": [
+      "noun"
+    ],
+    "swords": [
+      "noun"
+    ],
+    "table": [
+      "noun"
+    ],
+    "take": [
+      "syntax",
+      "verb"
+    ],
+    "talk": [
+      "syntax",
+      "verb"
+    ],
+    "taste": [
+      "verb"
+    ],
+    "taunt": [
+      "verb"
+    ],
+    "tea": [
+      "adjective"
+    ],
+    "teapot": [
+      "noun"
+    ],
+    "tears": [
+      "noun"
+    ],
+    "tell": [
+      "syntax",
+      "verb"
+    ],
+    "temple": [
+      "noun",
+      "verb"
+    ],
+    "the": [
+      "buzz",
+      "code_literal"
+    ],
+    "them": [
+      "noun"
+    ],
+    "then": [
+      "buzz",
+      "code_literal"
+    ],
+    "thin": [
+      "adjective"
+    ],
+    "three": [
+      "adjective"
+    ],
+    "through": [
+      "preposition"
+    ],
+    "throw": [
+      "syntax",
+      "verb"
+    ],
+    "thru": [
+      "preposition"
+    ],
+    "thrust": [
+      "verb"
+    ],
+    "tie": [
+      "syntax",
+      "verb"
+    ],
+    "to": [
+      "code_literal",
+      "preposition",
+      "syntax"
+    ],
+    "tomb": [
+      "noun",
+      "pseudo"
+    ],
+    "toss": [
+      "verb"
+    ],
+    "touch": [
+      "verb"
+    ],
+    "trail": [
+      "noun"
+    ],
+    "treasure": [
+      "noun",
+      "syntax",
+      "verb"
+    ],
+    "triangular": [
+      "adjective"
+    ],
+    "trophy": [
+      "adjective"
+    ],
+    "trunk": [
+      "noun"
+    ],
+    "tug": [
+      "verb"
+    ],
+    "tunnel": [
+      "noun"
+    ],
+    "turn": [
+      "syntax",
+      "verb"
+    ],
+    "u": [
+      "direction",
+      "preposition"
+    ],
+    "ulysses": [
+      "verb"
+    ],
+    "unattach": [
+      "verb"
+    ],
+    "under": [
+      "preposition",
+      "syntax"
+    ],
+    "underneath": [
+      "preposition"
+    ],
+    "unfasten": [
+      "verb"
+    ],
+    "unhook": [
+      "verb"
+    ],
+    "unicorn": [
+      "noun"
+    ],
+    "unlock": [
+      "syntax",
+      "verb"
+    ],
+    "unscript": [
+      "syntax",
+      "verb"
+    ],
+    "untie": [
+      "syntax",
+      "verb"
+    ],
+    "up": [
+      "direction",
+      "preposition",
+      "syntax"
+    ],
+    "used": [
+      "adjective"
+    ],
+    "using": [
+      "preposition"
+    ],
+    "vault": [
+      "noun"
+    ],
+    "vellum": [
+      "noun"
+    ],
+    "velvet": [
+      "adjective"
+    ],
+    "verbose": [
+      "syntax",
+      "verb"
+    ],
+    "version": [
+      "syntax",
+      "verb"
+    ],
+    "violin": [
+      "noun"
+    ],
+    "volcano": [
+      "adjective"
+    ],
+    "w": [
+      "adjective",
+      "direction"
+    ],
+    "wade": [
+      "verb"
+    ],
+    "wait": [
+      "syntax",
+      "verb"
+    ],
+    "wake": [
+      "syntax",
+      "verb"
+    ],
+    "walk": [
+      "syntax",
+      "verb"
+    ],
+    "wall": [
+      "code_literal",
+      "noun"
+    ],
+    "wand": [
+      "noun"
+    ],
+    "wands": [
+      "noun"
+    ],
+    "warning": [
+      "adjective"
+    ],
+    "water": [
+      "noun"
+    ],
+    "wave": [
+      "syntax",
+      "verb"
+    ],
+    "wax": [
+      "adjective"
+    ],
+    "wear": [
+      "syntax",
+      "verb"
+    ],
+    "well": [
+      "code_literal",
+      "noun"
+    ],
+    "west": [
+      "adjective",
+      "direction"
+    ],
+    "western": [
+      "adjective"
+    ],
+    "what": [
+      "verb"
+    ],
+    "whats": [
+      "verb"
+    ],
+    "where": [
+      "verb"
+    ],
+    "white": [
+      "adjective"
+    ],
+    "wicker": [
+      "adjective"
+    ],
+    "win": [
+      "syntax",
+      "verb"
+    ],
+    "wind": [
+      "syntax",
+      "verb"
+    ],
+    "winding": [
+      "adjective"
+    ],
+    "window": [
+      "noun"
+    ],
+    "winnage": [
+      "verb"
+    ],
+    "wire": [
+      "noun"
+    ],
+    "wish": [
+      "noun",
+      "syntax",
+      "verb"
+    ],
+    "with": [
+      "preposition",
+      "syntax"
+    ],
+    "wizard": [
+      "adjective",
+      "noun"
+    ],
+    "woman": [
+      "noun"
+    ],
+    "wooden": [
+      "adjective"
+    ],
+    "work": [
+      "adjective"
+    ],
+    "workbench": [
+      "noun"
+    ],
+    "worm": [
+      "noun"
+    ],
+    "worn": [
+      "adjective"
+    ],
+    "xyzzy": [
+      "verb"
+    ],
+    "y": [
+      "buzz",
+      "code_literal"
+    ],
+    "yank": [
+      "verb"
+    ],
+    "yell": [
+      "syntax",
+      "verb"
+    ],
+    "yes": [
+      "buzz",
+      "code_literal"
+    ],
+    "young": [
+      "adjective"
+    ],
+    "z": [
+      "verb"
+    ],
+    "zork": [
+      "adjective",
+      "syntax",
+      "verb"
+    ],
+    "zorkmid": [
+      "adjective",
+      "noun"
+    ],
+    "zurich": [
+      "adjective",
+      "noun"
+    ],
+    "zzmgck": [
+      "noun"
+    ]
+  },
+  "categories": {
+    "verbs": [
+      "#command",
+      "#random",
+      "#record",
+      "#unrecord",
+      "$verify",
+      "activate",
+      "answer",
+      "apply",
+      "ask",
+      "attach",
+      "attack",
+      "awake",
+      "back",
+      "banish",
+      "barf",
+      "bathe",
+      "begone",
+      "bite",
+      "blast",
+      "block",
+      "blow",
+      "board",
+      "brandish",
+      "break",
+      "brief",
+      "brush",
+      "bug",
+      "burn",
+      "carry",
+      "cast",
+      "catch",
+      "chant",
+      "chase",
+      "chomp",
+      "chuck",
+      "clean",
+      "climb",
+      "close",
+      "come",
+      "command",
+      "consume",
+      "count",
+      "cross",
+      "curse",
+      "cut",
+      "damage",
+      "damn",
+      "deflate",
+      "describe",
+      "destroy",
+      "diagnose",
+      "dig",
+      "disembark",
+      "disenchant",
+      "dispatch",
+      "dive",
+      "donate",
+      "douse",
+      "drink",
+      "drive",
+      "drop",
+      "eat",
+      "echo",
+      "enchant",
+      "enter",
+      "examine",
+      "exit",
+      "exorcise",
+      "extinguish",
+      "fasten",
+      "feed",
+      "feel",
+      "fight",
+      "fill",
+      "find",
+      "fix",
+      "flip",
+      "follow",
+      "ford",
+      "free",
+      "frobozz",
+      "fuck",
+      "gaze",
+      "get",
+      "give",
+      "glue",
+      "go",
+      "grab",
+      "grease",
+      "hand",
+      "hatch",
+      "hello",
+      "hi",
+      "hide",
+      "hit",
+      "hold",
+      "hop",
+      "hurl",
+      "hurt",
+      "i",
+      "ignite",
+      "imbibe",
+      "incant",
+      "incinerate",
+      "inflat",
+      "injure",
+      "insert",
+      "inventory",
+      "jump",
+      "kick",
+      "kill",
+      "kiss",
+      "knock",
+      "l",
+      "launch",
+      "lean",
+      "leap",
+      "leave",
+      "lift",
+      "light",
+      "liquify",
+      "listen",
+      "lock",
+      "look",
+      "lose",
+      "lower",
+      "lubricate",
+      "make",
+      "melt",
+      "molest",
+      "move",
+      "mumble",
+      "murder",
+      "odysseus",
+      "offer",
+      "oil",
+      "open",
+      "pat",
+      "patch",
+      "peal",
+      "pet",
+      "pick",
+      "pierce",
+      "place",
+      "play",
+      "plug",
+      "plugh",
+      "poke",
+      "pour",
+      "pray",
+      "press",
+      "proceed",
+      "pull",
+      "pump",
+      "puncture",
+      "pursue",
+      "push",
+      "put",
+      "q",
+      "quit",
+      "raise",
+      "rap",
+      "rape",
+      "read",
+      "release",
+      "remove",
+      "repair",
+      "repent",
+      "reply",
+      "restart",
+      "restore",
+      "ring",
+      "roll",
+      "rub",
+      "run",
+      "save",
+      "say",
+      "score",
+      "scream",
+      "script",
+      "search",
+      "secure",
+      "see",
+      "seek",
+      "send",
+      "set",
+      "shake",
+      "shit",
+      "shout",
+      "shut",
+      "sigh",
+      "sit",
+      "skim",
+      "skip",
+      "slay",
+      "slice",
+      "slide",
+      "smash",
+      "smell",
+      "sniff",
+      "spill",
+      "spin",
+      "spray",
+      "squeeze",
+      "stab",
+      "stand",
+      "stare",
+      "startle",
+      "stay",
+      "step",
+      "strike",
+      "stuff",
+      "super",
+      "superbrief",
+      "surprise",
+      "swallow",
+      "swim",
+      "swing",
+      "take",
+      "talk",
+      "taste",
+      "taunt",
+      "tell",
+      "temple",
+      "throw",
+      "thrust",
+      "tie",
+      "toss",
+      "touch",
+      "treasure",
+      "tug",
+      "turn",
+      "ulysses",
+      "unattach",
+      "unfasten",
+      "unhook",
+      "unlock",
+      "unscript",
+      "untie",
+      "verbose",
+      "version",
+      "wade",
+      "wait",
+      "wake",
+      "walk",
+      "wave",
+      "wear",
+      "what",
+      "whats",
+      "where",
+      "win",
+      "wind",
+      "winnage",
+      "wish",
+      "xyzzy",
+      "yank",
+      "yell",
+      "z",
+      "zork"
+    ],
+    "nouns": [
+      "adventurer",
+      "air",
+      "alembic",
+      "animal",
+      "aquarium",
+      "arbor",
+      "art",
+      "aviator",
+      "bag",
+      "ball",
+      "balloon",
+      "basket",
+      "bat",
+      "bench",
+      "bills",
+      "blade",
+      "bless",
+      "blessings",
+      "book",
+      "books",
+      "bottle",
+      "box",
+      "breath",
+      "brick",
+      "bridge",
+      "brochure",
+      "bucket",
+      "bush",
+      "button",
+      "c3po",
+      "cabinet",
+      "cage",
+      "cake",
+      "cakes",
+      "can",
+      "candles",
+      "candy",
+      "card",
+      "case",
+      "cerberus",
+      "chasm",
+      "chest",
+      "circle",
+      "club",
+      "coil",
+      "coin",
+      "collar",
+      "compass",
+      "cover",
+      "crack",
+      "crawlway",
+      "cretin",
+      "crown",
+      "crypt",
+      "cube",
+      "curtain",
+      "degree",
+      "demon",
+      "devil",
+      "diploma",
+      "dirt",
+      "djinn",
+      "dog",
+      "door",
+      "dragon",
+      "etchings",
+      "f",
+      "flask",
+      "floor",
+      "footpad",
+      "fuse",
+      "gazebo",
+      "genie",
+      "glacier",
+      "glamdring",
+      "glass",
+      "gnome",
+      "gold",
+      "graces",
+      "grasshoppers",
+      "grave",
+      "ground",
+      "grue",
+      "guardian",
+      "h2o",
+      "hand",
+      "hands",
+      "head",
+      "heads",
+      "hedge",
+      "hedges",
+      "her",
+      "him",
+      "hole",
+      "hook",
+      "hound",
+      "ice",
+      "icing",
+      "instructions",
+      "intnum",
+      "it",
+      "keeper",
+      "key",
+      "keyhole",
+      "knives",
+      "krebf",
+      "label",
+      "lady",
+      "lamp",
+      "lantern",
+      "leak",
+      "letter",
+      "lid",
+      "light",
+      "liquid",
+      "lizard",
+      "lungs",
+      "magician",
+      "man",
+      "mass",
+      "mat",
+      "match",
+      "matchbook",
+      "matches",
+      "me",
+      "menhir",
+      "money",
+      "monster",
+      "moss",
+      "mosses",
+      "mouth",
+      "myself",
+      "necklace",
+      "newspaper",
+      "note",
+      "opener",
+      "orcrist",
+      "package",
+      "painting",
+      "pair",
+      "palantir",
+      "paper",
+      "passage",
+      "path",
+      "pearls",
+      "pentagram",
+      "piece",
+      "placem",
+      "pole",
+      "poles",
+      "pool",
+      "portrait",
+      "post",
+      "posts",
+      "pot",
+      "princess",
+      "quantity",
+      "r2d2",
+      "rack",
+      "ravine",
+      "receptacle",
+      "repellent",
+      "ribbon",
+      "robby",
+      "robot",
+      "rock",
+      "rope",
+      "rose",
+      "roses",
+      "ruby",
+      "safe",
+      "sailor",
+      "sand",
+      "self",
+      "serpent",
+      "set",
+      "slot",
+      "smaug",
+      "snake",
+      "sorceror",
+      "sphere",
+      "stack",
+      "staircase",
+      "stairs",
+      "stairway",
+      "stamp",
+      "stand",
+      "stands",
+      "star",
+      "statuette",
+      "steps",
+      "stone",
+      "stradivarius",
+      "stream",
+      "string",
+      "structure",
+      "sword",
+      "swords",
+      "table",
+      "teapot",
+      "tears",
+      "temple",
+      "them",
+      "tomb",
+      "trail",
+      "treasure",
+      "trunk",
+      "tunnel",
+      "unicorn",
+      "vault",
+      "vellum",
+      "violin",
+      "wall",
+      "wand",
+      "wands",
+      "water",
+      "well",
+      "window",
+      "wire",
+      "wish",
+      "wizard",
+      "woman",
+      "workbench",
+      "worm",
+      "zorkmid",
+      "zurich",
+      "zzmgck"
+    ],
+    "adjectives": [
+      "antique",
+      "baby",
+      "bank",
+      "bare",
+      "barred",
+      "baseball",
+      "beautiful",
+      "black",
+      "blue",
+      "braided",
+      "brass",
+      "broken",
+      "candied",
+      "chalk",
+      "china",
+      "clay",
+      "clear",
+      "cloth",
+      "cobwebbed",
+      "cold",
+      "crypt",
+      "crystal",
+      "dark",
+      "dead",
+      "deep",
+      "delicate",
+      "dented",
+      "deposit",
+      "diamond",
+      "dimly",
+      "dog",
+      "dull",
+      "dusty",
+      "e",
+      "east",
+      "eastern",
+      "elvish",
+      "enormous",
+      "f",
+      "fancy",
+      "flathead",
+      "flowing",
+      "forbidding",
+      "forest",
+      "frobozz",
+      "frosted",
+      "gaudy",
+      "giant",
+      "glass",
+      "glossy",
+      "glowing",
+      "gold",
+      "great",
+      "green",
+      "grue",
+      "handsome",
+      "headed",
+      "heavy",
+      "huge",
+      "hungry",
+      "icy",
+      "iron",
+      "large",
+      "leather",
+      "letter",
+      "little",
+      "long",
+      "lurking",
+      "magic",
+      "mangled",
+      "many",
+      "marble",
+      "metal",
+      "moby",
+      "n",
+      "narrow",
+      "nasty",
+      "neat",
+      "news",
+      "newspaper",
+      "nicked",
+      "north",
+      "northe",
+      "oak",
+      "oblong",
+      "obsidian",
+      "old",
+      "orange",
+      "pearl",
+      "perfect",
+      "phosphorescent",
+      "place",
+      "priceless",
+      "purple",
+      "rare",
+      "red",
+      "rickety",
+      "rose",
+      "rotten",
+      "round",
+      "ruby",
+      "rusty",
+      "s",
+      "safety",
+      "sapphire",
+      "satin",
+      "sea",
+      "secret",
+      "shimmering",
+      "silent",
+      "sinister",
+      "small",
+      "smoky",
+      "solid",
+      "south",
+      "southe",
+      "square",
+      "steel",
+      "steep",
+      "stone",
+      "strange",
+      "tea",
+      "thin",
+      "three",
+      "triangular",
+      "trophy",
+      "used",
+      "velvet",
+      "volcano",
+      "w",
+      "warning",
+      "wax",
+      "west",
+      "western",
+      "white",
+      "wicker",
+      "winding",
+      "wizard",
+      "wooden",
+      "work",
+      "worn",
+      "young",
+      "zork",
+      "zorkmid",
+      "zurich"
+    ],
+    "directions": [
+      "cross",
+      "d",
+      "down",
+      "e",
+      "east",
+      "ford",
+      "in",
+      "inside",
+      "into",
+      "land",
+      "n",
+      "ne",
+      "north",
+      "northe",
+      "northwest",
+      "nw",
+      "out",
+      "s",
+      "se",
+      "south",
+      "southe",
+      "southwest",
+      "sw",
+      "u",
+      "up",
+      "w",
+      "west"
+    ],
+    "prepositions": [
+      "about",
+      "across",
+      "around",
+      "at",
+      "away",
+      "behind",
+      "below",
+      "beneath",
+      "d",
+      "down",
+      "for",
+      "from",
+      "in",
+      "inside",
+      "into",
+      "off",
+      "on",
+      "onto",
+      "out",
+      "over",
+      "through",
+      "thru",
+      "to",
+      "u",
+      "under",
+      "underneath",
+      "up",
+      "using",
+      "with"
+    ],
+    "buzz_words": [
+      "\"",
+      ",",
+      ".",
+      "a",
+      "again",
+      "all",
+      "an",
+      "and",
+      "but",
+      "except",
+      "fall",
+      "fantasize",
+      "fear",
+      "feeble",
+      "fence",
+      "ferment",
+      "fierce",
+      "filch",
+      "fireproof",
+      "float",
+      "fluoresce",
+      "freeze",
+      "frotz",
+      "fry",
+      "fudge",
+      "fumble",
+      "g",
+      "here",
+      "is",
+      "no",
+      "of",
+      "one",
+      "oops",
+      "ozmoo",
+      "the",
+      "then",
+      "y",
+      "yes"
+    ],
+    "pseudo_nouns": [
+      "crack",
+      "crypt",
+      "foobar",
+      "hole",
+      "homunculi",
+      "mortar",
+      "owl",
+      "pestle",
+      "riddle",
+      "stalactite",
+      "stalagmite",
+      "tomb"
+    ],
+    "code_literals": [
+      "a",
+      "again",
+      "all",
+      "an",
+      "and",
+      "but",
+      "comma",
+      "except",
+      "fall",
+      "fantasize",
+      "fear",
+      "feeble",
+      "fence",
+      "ferment",
+      "fierce",
+      "filch",
+      "float",
+      "fluoresce",
+      "freeze",
+      "fry",
+      "fudge",
+      "fumble",
+      "g",
+      "hello",
+      "intnum",
+      "it",
+      "me",
+      "of",
+      "one",
+      "oops",
+      "out",
+      "period",
+      "q",
+      "quit",
+      "quote",
+      "restart",
+      "restore",
+      "the",
+      "then",
+      "to",
+      "wall",
+      "well",
+      "y",
+      "yes"
+    ]
+  }
+}
